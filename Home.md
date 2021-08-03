@@ -1,0 +1,6 @@
+# Welcome to the Animal Crossing: New Leaf but poorly translated wiki!
+Hi! Welcome! I plan to use this wiki for documentation about how Animal Crossing: New Leaf handles text, however I don't know much yet.
+If you have anything interesting to add about how AC:NL works, make a [new issue](https://github.com/vilijur/acnl-translated/issues/new) with the `documentation` tag.
+
+## That's it
+You can go back to what you was doing before **:>**
