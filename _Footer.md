@@ -1,0 +1,1 @@
+This Wiki is for documentation about AC:NL's inner workings when it comes to text files (and soon images/graphics). It is a work in progress, and some things may be incorrect.
