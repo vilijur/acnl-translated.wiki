@@ -1,5 +1,10 @@
 # Welcome to the Animal Crossing: New Leaf but poorly translated wiki!
 Hi! Welcome! I plan to use this wiki for documentation about how Animal Crossing: New Leaf handles text, however I don't know much yet.
+
+# Index
+* [The Script folder](https://github.com/vilijur/acnl-translated/wiki/The-Script-folder)
+
+## Contribute to the documentation
 If you have anything interesting to add about how AC:NL works, make a [new issue](https://github.com/vilijur/acnl-translated/issues/new) with the `documentation` tag.
 
 ## That's it
