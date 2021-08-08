@@ -1,5 +1,5 @@
 # What is it?
-In Animal Crossing: New Leaf's ROM, there's a folder called `Script`. The `Scrip` folder is where all text for the game is stored, taking up a total of 250 MB. Most files use the `umsbt` file type, which is an archive used in specific 3DS games. With this being a poor translation of a video game, a folder like this is vital for this mod/ROM Hack. So, what is it's contents? Well...
+In Animal Crossing: New Leaf's ROM, there's a folder called `Script`. The `Script` folder is where all text for the game is stored, taking up a total of 250 MB. Most files use the `umsbt` file type, which is an archive used in specific 3DS games. With this being a poor translation of a video game, a folder like this is vital for this mod/ROM Hack. So, what is it's contents? Well...
 
 ## The contents of `Script`
 Inside the `Script` foler, there are 6 folders and 2 files.
