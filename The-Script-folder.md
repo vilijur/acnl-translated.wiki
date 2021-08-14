@@ -23,7 +23,7 @@ Each folder serves a different purpose, so I'll cover them in their own (sub) se
 `Flow` is a folder that contains `msbf` files. As of now, I do not know much about the `Flow` folder, however it's probably used for dialog options, to keep the "flow" going. There is also no known text files I can edit here, so I will most likely leave it as is.
 
 ### MailN and MailR
-`MailN` and `MailR` are folders used for mail, hence why I'm talking about both at the same time. `MailN` seems to be the contents of mail villagers (or special characters) can send to the player, while `MailR` seems to be a villager's response to mail received from the player.
+`MailN` and `MailR` are folders used for mail, hence why I'm talking about both at the same time. `MailN` is the contents of mail that villagers (or special characters) can send to the player. It is split into 3 folders, `From`, `Msg` and `To`. `From` and `To` contains the "To `player`" and "From `sender`" type of text seen at the top and bottom of each letter, and `Msg` contains the main point of letters, the message. `MailR` seems to be a villager's response to mail received from the player.
 
 ### Str
 `Str` is a folder which contains the UI elements of Animal Crossing: New Leaf, including `SYS_2D_UI`, the first file translated for this mod.
