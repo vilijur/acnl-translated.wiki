@@ -1,4 +1,4 @@
-# Welcome to the Animal Crossing: New Leaf but poorly translated wiki!
+# Welcome to the Animal Crossing: New Leaf but poorly translated wiki! (also a working title)
 Hi! Welcome! I plan to use this wiki for documentation about how Animal Crossing: New Leaf handles text, however I don't know much yet.
 
 # Index
