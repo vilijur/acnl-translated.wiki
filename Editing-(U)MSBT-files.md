@@ -9,7 +9,7 @@ Now that we got the boring yada yada blah blah blah out of the way, it's time to
 
 Since this page is gonna cover a lot (and I mean, a **lot**), I'm gonna have to split it up into multiple sections. Navigating shouldn't be too hard, as not only will you be able to use the sidebar on the.. side, you'll also have hyperlinks here to get to where you wanna go. Though, keep in mind some sections may not be as up to date as others, and this page is still a work in progress. If something isn't hyperlinked, it probably doesn't exist. Everything is also subject to change.
 ## Index
-* Getting Started](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#getting-started)
+* [Getting Started](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#getting-started)
 * [Extracting the File](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#extracting-the-file)
 * [Editing the File](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#editing-the-file)
 * [Hex Editing](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#hex-editing)
