@@ -9,13 +9,13 @@ Now that we got the boring yada yada blah blah blah out of the way, it's time to
 
 Since this page is gonna cover a lot (and I mean, a **lot**), I'm gonna have to split it up into multiple sections. Navigating shouldn't be too hard, as not only will you be able to use the sidebar on the.. side, you'll also have hyperlinks here to get to where you wanna go. Though, keep in mind some sections may not be as up to date as others, and this page is still a work in progress. If something isn't hyperlinked, it probably doesn't exist. Everything is also subject to change.
 ## Index
-* Getting Started
-* Extracting the File
-* Editing the File
-* Hex Editing
-* Saving the File
-* Repacking
-* Play Testing
+* Getting Started](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#getting-started)
+* [Extracting the File](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#extracting-the-file)
+* [Editing the File](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#editing-the-file)
+* [Hex Editing](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#hex-editing)
+* [Saving the File](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#saving-the-file)
+* [Repacking](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#repacking)
+* [Play Testing](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#play-testing)
 
 # Getting Started
 To get started, we're gonna need a few things. One of those is [MSBT Editor Reloaded](https://github.com/IcySon55/3DLandMSBTeditor/releases/). Although quite old, it should run perfectly fine on Windows 10. You'll also need a Windows install, minimum being Windows 7 (If you do decide to use Windows 7, make sure to run it in a Virtual Machine with no internet access). You'll also need either [7-Zip](https://www.7-zip.org/) or [WinRAR](https://www.win-rar.com/start.html?&L=0) to extract the `rar` file. To "install" MSBT Editor Reloaded, extract the contents to a folder. You can then make a shortcut to it on your Desktop. Open it up and make sure it loads. That's it, you're ready to get editing.
@@ -57,7 +57,7 @@ Here is the Hex View:
 
 ![](https://github.com/vilijur/wikiimages/blob/main/Wiki%20images/CTA:ANS:BA/Editing%20a%20File/Editing4.png?raw=true)
 
-It is exactly what it says it is: a hex view. You can see, and modify, the hex values using this. This comes in handy later. We'll talk more about it in Hex Editing
+It is exactly what it says it is: a hex view. You can see, and modify, the hex values using this. This comes in handy later. We'll talk more about it in [Hex Editing](https://github.com/vilijur/acnl-translated/wiki/Editing-(U)MSBT-files#hex-editing)
 
 Finally, the bar at the bottom:
 
