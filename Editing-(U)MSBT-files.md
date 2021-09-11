@@ -29,6 +29,7 @@ You'll then be given a window that looks like this:
 ![](https://github.com/vilijur/wikiimages/blob/main/Wiki%20images/CTA:ANS:BA/Extracting%20a%20File/Extracting2.png?raw=true)
 
 This is where you locate and choose the file (in this case, `SYS_2D_UI.umsbt`). After you select the file, you'll be presented with this window... 
+
 ![](https://github.com/vilijur/wikiimages/blob/main/Wiki%20images/CTA:ANS:BA/Extracting%20a%20File/Extracting3.png?raw=true)
 
 ...where you should select the folder where you want to extract the contents of the `umsbt` file. If you get this message, you're good to go!
