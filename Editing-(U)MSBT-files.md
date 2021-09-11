@@ -67,7 +67,40 @@ Finally, the bar at the bottom:
 This is basically a status bar, and nothing more. It tells you what string you're on, the status of the file, and how many strings there are in the file.
 
 # Hex Editing
-This is currently a work in progress, and will be made available at a later date. In fact, it might be so big that I give it a separate page. Whatever the case might be, I will cover the basics here.
+Since we're basically hacking a game, we need to know how to Hex Edit 101. Now, these are more basic then you'd find by searching up "how do hex editor" on your search engine of choice (Most likely Google), but I feel like these are important enough to know when it comes to hex editing `msbt` files.
+
+Basically, a hex value has two letters, or number, or a mix of both. For example, `6F` is a lowercase o, while `00` is nothing (usually a space). Numbers go up from 0 to 9, and letters go from A to F. Both a letter and a number can be in the same hex value, in any order (0F and E0 are both hex values.) A string of hex values will look something like this: 
+
+`67 00 65 00 78 00 20 00 69 00 73 00 20 00 6F 00 75 00 72 00 20 00 6C 00 6F 00 72 00 64 00 20 00 61 00 6E 00 64 00 20 00 73 00 61 00 76 00 69 00 6F 00 75 00 72 00 00 00`
+
+You may notice there are a lot of `00` there, as this is text turned into hex. Every letter off of the English alphabet has a `00` after them since other letters from other languages are usually two hex values together (i.e, `67 67` is 杧). If you've opened a `.bin` file with something like notepad, what notepad tries to do is to render the letter the hex value represents, which is why it looks like gibberish.
+
+Here is how the above string of hex values looks like in the editor:
+
+![](https://github.com/vilijur/wikiimages/blob/main/Wiki%20images/CTA:ANS:BA/Hex%20Editing/hex1.png?raw=true)
+
+On the left of the hex view/editor is the hex values, and on the right is what the hex value represents. Clicking on one will highlight the other.
+
+![](https://github.com/vilijur/wikiimages/blob/main/Wiki%20images/CTA:ANS:BA/Hex%20Editing/hex2.png?raw=true)
+
+Here, I clicked on the lowercase i, and it highlighted the value `69`. Therefore, this means that lowercase `i`'s hex value is `69`. Now, how about modifying the hex values? Well, it's quite simple:
+
+First, click on the hex value you want to modify. Keep in mind that you can click on the first or the second one. They are not linked. Here, I click on the first one:
+
+![](https://github.com/vilijur/wikiimages/blob/main/Wiki%20images/CTA:ANS:BA/Hex%20Editing/hex3.png?raw=true)
+
+After clicking on a number/letter in the hex value, it will be highlighted as shown above. You can change this part of the value to anything you want, as long as it's a number from 0 to 9 or a letter from A to F. After typing in a valid character, it'll move onto the next part of the value:
+
+![](https://github.com/vilijur/wikiimages/blob/main/Wiki%20images/CTA:ANS:BA/Hex%20Editing/hex4.png?raw=true)
+
+You can then edit the same way you edited the first part of the value. Here I changed `g` to ``
+
+![](https://github.com/vilijur/wikiimages/blob/main/Wiki%20images/CTA:ANS:BA/Hex%20Editing/hex5.png?raw=true)
+
+And that should be all the basics you need to know about hex editing `msbt` files.
+
+### More information
+Now, New Leaf has some text that doesn't get rendered correctly by a PC, since it's more code then text. These values, and what they mean, will be put in a separate page, which I'll hyperlink when I make it.
 
 # Saving the File
 So, you've gone though the strings and made some edits. Excellent! Now, let's save that hard work. In fact, it's really simple! So simple that I don't even need to provide images. Just save the file like you'd save any ol' file. File, Save, and you're done!
