@@ -22,6 +22,7 @@ To get started, we're gonna need a few things. One of those is [MSBT Editor Relo
 
 # Extracting the File
 Now, depending on how you extracted the ROM, you may have an `UMSBT` file or `MSBT` file. If you have an `MSBT` file, then skip this part, but if you have a `UMSBT` file, you'll need to extract it first. You can't extract it with File Explorer, so you'll need to use MSBT Editor Reloaded. Open it if you haven't already, then go to the toolbar at the top. Hover over to Tools, then UMSBT, then Extract. (You can also press F9)
+
 ![](https://github.com/vilijur/wikiimages/blob/main/Wiki%20images/CTA:ANS:BA/Extracting%20a%20File/Extracting.png?raw=true)
 
 You'll then be given a window that looks like this:
@@ -40,6 +41,7 @@ This is where you locate and choose the file (in this case, `SYS_2D_UI.umsbt`). 
 Now comes the exciting bit, the actual editing. If you try and open the `msbt` file like you would a normal file type, Windows will ask what program to use. Locate `MsbtEditor.exe` and select it. From now on, Windows should open `MsbtEditor.exe` when you attempt to open a `msbt` file. Makes things a little bit easy if I do say so myself.
 
 Here's what the editor looks like with a file open:
+
 ![](https://github.com/vilijur/wikiimages/blob/main/Wiki%20images/CTA:ANS:BA/Editing%20a%20File/Editing1.png?raw=true)
 
 On the left are the strings:
@@ -68,6 +70,10 @@ This is basically a status bar, and nothing more. It tells you what string you'r
 
 # Hex Editing
 Since we're basically hacking a game, we need to know how to Hex Edit 101. Now, these are more basic then you'd find by searching up "how do hex editor" on your search engine of choice (Most likely Google), but I feel like these are important enough to know when it comes to hex editing `msbt` files.
+
+### Small Disclaimer 
+
+I'm no expert with hex editing, so I might get a few terms wrong. This is mostly based on my assumptions. Now back to your regularly scheduled hex editing:
 
 Basically, a hex value has two letters, or number, or a mix of both. For example, `6F` is a lowercase o, while `00` is nothing (usually a space). Numbers go up from 0 to 9, and letters go from A to F. Both a letter and a number can be in the same hex value, in any order (0F and E0 are both hex values.) A string of hex values will look something like this: 
 
